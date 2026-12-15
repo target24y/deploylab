@@ -1,0 +1,9 @@
+﻿node_modules/
+.claude/
+*.log
+.env
+.env.*
+*.pem
+*.key
+Thumbs.db
+

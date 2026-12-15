@@ -1,0 +1,11 @@
+{
+  "name": "DeployLab",
+  "short_name": "DeployLab",
+  "description": "Interactive SSH, Docker and server deployment learning platform.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#2457d6",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

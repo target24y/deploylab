@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="description" content="DeployLab v0.9 Preview: interactive lessons and a simulated terminal for learning SSH, Docker, Docker Compose and Linux server deployment.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>DeployLab</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="top">
+  <button id="menu" class="icon-btn" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="true">☰</button>
+  <a class="brand" href="#/"><span class="logo" aria-hidden="true">▣</span> DeployLab</a><span class="ver" title="Early preview, still being tested">v0.9 Preview</span>
+  <div id="search" class="search-box" role="search"><label class="sr" for="q">Search lessons, commands and labs</label><input id="q" type="search" placeholder="Search…  ( / )" autocomplete="off"><div id="results" class="results" role="listbox" hidden></div></div>
+  <div class="prog" title="Overall progress"><div class="bar"><i id="overall"></i></div><span id="overall-t">0% complete</span></div>
+  <button id="theme" class="icon-btn" aria-label="Switch theme">🌙</button>
+</header>
+<div id="scrim" class="scrim"></div>
+<nav id="nav" class="side" aria-label="Course navigation"></nav>
+<main id="view" class="main" tabindex="-1"><noscript><p>DeployLab needs JavaScript enabled. It runs entirely in your browser and sends nothing anywhere.</p></noscript><p>Loading…</p></main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
